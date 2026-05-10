@@ -1,6 +1,7 @@
 import ownerImg from "./assets/owner.png"
 import logoImg from "./assets/logo.png"
 import heroImg from "./assets/hero.png"
+import rasgullaImg from "./assets/rasgulla.png"
 
 function App() {
   const movingSweets = [
@@ -12,7 +13,7 @@ function App() {
 
     "https://images.unsplash.com/photo-1603532648955-039310d9ed75?q=80&w=1200&auto=format&fit=crop",
 
-    "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=1200&auto=format&fit=crop",
+    rasgullaImg,
 
     "https://images.unsplash.com/photo-1605197161470-5d3c8f8f0f8d?q=80&w=1200&auto=format&fit=crop",
   ]
@@ -43,7 +44,6 @@ function App() {
     <div
       style={{
         width: "100%",
-        maxWidth: "100vw",
         overflowX: "hidden",
         background: "#f8f1e7",
         fontFamily: "Georgia, serif",
@@ -170,27 +170,29 @@ function App() {
           }}
         />
 
-        {/* TOP CONTENT */}
+        {/* TOP SECTION */}
 
         <div
           style={{
             position: "relative",
             zIndex: 10,
             width: "100%",
+            padding: "50px 4%",
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
+            gap: "30px",
             flexWrap: "wrap",
-            gap: "20px",
-            padding: "40px 50px 0px",
           }}
         >
           {/* LOGO */}
 
           <div
             style={{
-              width: "25%",
+              flex: "1",
               minWidth: "250px",
+              display: "flex",
+              justifyContent: "flex-start",
             }}
           >
             <img
@@ -198,19 +200,19 @@ function App() {
               alt="logo"
               style={{
                 width: "100%",
-                maxWidth: "260px",
+                maxWidth: "300px",
                 borderRadius: "20px",
                 boxShadow: "0 10px 25px rgba(0,0,0,0.2)",
               }}
             />
           </div>
 
-          {/* CENTER TEXT */}
+          {/* CENTER */}
 
           <div
             style={{
-              width: "45%",
-              minWidth: "400px",
+              flex: "1.5",
+              minWidth: "350px",
               textAlign: "center",
             }}
           >
@@ -249,7 +251,6 @@ function App() {
               style={{
                 fontSize: "42px",
                 color: "#6b140c",
-                marginBottom: "10px",
               }}
             >
               Since 1997
@@ -269,7 +270,6 @@ function App() {
                 fontSize: "clamp(24px, 2vw, 38px)",
                 color: "#5b140a",
                 lineHeight: "1.4",
-                marginTop: "10px",
               }}
             >
               Tradition of Taste,
@@ -299,8 +299,8 @@ function App() {
 
           <div
             style={{
-              width: "25%",
-              minWidth: "280px",
+              flex: "1",
+              minWidth: "260px",
               display: "flex",
               justifyContent: "flex-end",
             }}
@@ -310,7 +310,7 @@ function App() {
               alt="owner"
               style={{
                 width: "100%",
-                maxWidth: "360px",
+                maxWidth: "380px",
                 animation: "ownerEntry 3s ease",
               }}
             />
@@ -323,13 +323,12 @@ function App() {
           style={{
             position: "relative",
             zIndex: 15,
-            width: "max-content",
+            width: "200%",
             display: "flex",
             gap: "35px",
             alignItems: "center",
             animation: "moveSweets 28s linear infinite",
-            padding: "0px 0px 25px 0px",
-            left: "-150px",
+            paddingBottom: "25px",
           }}
         >
           {[...movingSweets, ...movingSweets].map((img, index) => (
@@ -369,7 +368,6 @@ function App() {
             style={{
               fontSize: "60px",
               color: "#5b140a",
-              marginBottom: "10px",
             }}
           >
             Our Specialties
@@ -426,7 +424,6 @@ function App() {
                   style={{
                     color: "white",
                     fontSize: "36px",
-                    marginBottom: "8px",
                   }}
                 >
                   {item.title}
@@ -449,7 +446,7 @@ function App() {
         </div>
       </section>
 
-      {/* CONTACT SECTION */}
+      {/* CONTACT */}
 
       <div
         id="contact"
@@ -474,12 +471,9 @@ function App() {
             display: "flex",
             gap: "40px",
             flexWrap: "wrap",
-            alignItems: "stretch",
             justifyContent: "center",
           }}
         >
-          {/* MAP */}
-
           <div
             style={{
               flex: "1",
@@ -499,15 +493,11 @@ function App() {
                   border: "0",
                   borderRadius: "20px",
                   boxShadow: "0 10px 30px rgba(0,0,0,0.2)",
-                  cursor: "pointer",
                 }}
-                allowFullScreen=""
                 loading="lazy"
               ></iframe>
             </a>
           </div>
-
-          {/* DETAILS */}
 
           <div
             style={{
@@ -523,46 +513,24 @@ function App() {
               style={{
                 color: "#6d0000",
                 fontSize: "36px",
-                marginBottom: "25px",
               }}
             >
               Aggarwal Sweets & Bakers
             </h3>
 
-            <p
-              style={{
-                fontSize: "20px",
-                marginBottom: "20px",
-                lineHeight: "1.8",
-              }}
-            >
-              📍 Jalandhar Cantt, Jalandhar, Punjab 144005
+            <p style={{ fontSize: "20px" }}>
+              📍 Jalandhar Cantt, Punjab 144005
             </p>
 
-            <p
-              style={{
-                fontSize: "20px",
-                marginBottom: "20px",
-              }}
-            >
+            <p style={{ fontSize: "20px" }}>
               📞 +91 77078 87151
             </p>
 
-            <p
-              style={{
-                fontSize: "20px",
-                marginBottom: "20px",
-              }}
-            >
+            <p style={{ fontSize: "20px" }}>
               ✉️ agrawalsweets@gmail.com
             </p>
 
-            <p
-              style={{
-                fontSize: "20px",
-                marginBottom: "20px",
-              }}
-            >
+            <p style={{ fontSize: "20px" }}>
               🕒 Open Daily: 8:00 AM – 10:00 PM
             </p>
 
@@ -602,8 +570,6 @@ function App() {
         © 2026 Aggarwal's Sweets & Bakers • Deep Nagar, Jalandhar
       </footer>
 
-      {/* CSS */}
-
       <style>
         {`
           html {
@@ -615,7 +581,6 @@ function App() {
             padding: 0;
             overflow-x: hidden;
             width: 100%;
-            background: #f8f1e7;
           }
 
           * {

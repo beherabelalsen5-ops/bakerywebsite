@@ -14,8 +14,6 @@ function App() {
     "https://images.unsplash.com/photo-1603532648955-039310d9ed75?q=80&w=1200&auto=format&fit=crop",
 
     rasgullaImg,
-
-    "https://images.unsplash.com/photo-1605197161470-5d3c8f8f0f8d?q=80&w=1200&auto=format&fit=crop",
   ]
 
   const specialityItems = [
